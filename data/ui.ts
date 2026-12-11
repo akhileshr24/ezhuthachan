@@ -1,0 +1,358 @@
+import type { Language } from "@/context/AppPreferencesContext";
+
+export const UI_TEXT = {
+  en: {
+    siteTitle: "Thunchathu Ezhuthachan",
+    siteSubtitle: "c. 16th Century · Literary Monograph",
+    nav: {
+      overview: "Overview",
+      biography: "Biography",
+      works: "Major Works",
+      legacy: "Legacy & Script",
+      sources: "Sources",
+      menu: "Menu",
+      close: "Close",
+      switchToDark: "Switch to dark mode",
+      switchToLight: "Switch to light mode",
+    },
+    footer: {
+      fullName: "Thunchathu Ramanujan Ezhuthachan",
+      mlName: "തുഞ്ചത്ത് രാമാനുജൻ എഴുത്തച്ഛൻ",
+      about:
+        "An accessible English and Malayalam biographical archive dedicated to the sixteenth-century poet, philosopher, and architect of modern Malayalam literature.",
+      sectionsHeading: "Sections",
+      sectionLinks: {
+        overview: "Overview",
+        biography: "Full Biography & Timeline",
+        works: "Major Works & Excerpts",
+        legacy: "Legacy & Malayalam Script",
+        sources: "Sources & Further Reading",
+      },
+      landmarksHeading: "Historical Landmarks",
+      thunchanName: "Thunchan Parambu",
+      thunchanDesc: "Trikkandiyur, Tirur, Malappuram — Birthplace & Vidyarambham ground",
+      chittoorName: "Chittoor Gurumadom",
+      chittoorDesc: "Chittoor, Palakkad — Final ashram & manuscript repository",
+      colophonLeft: "Prepared as an independent educational monograph in English & Malayalam.",
+      colophonRight: "Malayalam script & IAST transliteration provided alongside commentary.",
+    },
+    home: {
+      eyebrow: "16th-Century Kerala · Literary Biography",
+      h1: "Thunchathu Ramanujan Ezhuthachan",
+      secondaryName: "തുഞ്ചത്ത് രാമാനുജൻ എഴുത്തച്ഛൻ",
+      leadPrefix: "The sixteenth-century poet, scholar, and teacher revered as the ",
+      leadEmphasis: "Father of Modern Malayalam Literature",
+      leadSuffix:
+        "—who standardized the Malayalam script, bridged Sanskrit philosophy with everyday speech, and placed the great Indian epics into the hands of ordinary households.",
+      ctaBio: "Read the Full Biography",
+      ctaWorks: "Explore Major Works",
+      portraitAlt: "Traditional portrait of Thunchathu Ramanujan Ezhuthachan",
+      portraitCaption: "Traditional depiction of Thunchathu Ramanujan Ezhuthachan",
+      dividerGlance: "At a Glance",
+      whyHeading: "Why Ezhuthachan Matters Today",
+      whyP1:
+        "Before Ezhuthachan, written literature in Kerala was divided between courtly Sanskritized verse accessible only to an educated elite and regional folk songs written in scripts ill-suited to broader literary expression. Working from village classrooms and palm-leaf manuscripts, he transformed Malayalam into a unified, expressive literary language.",
+      whyP2Before: "Rather than guarding sacred texts behind caste or linguistic barriers, he retold the ",
+      whyP2Ramayana: "Ramayana",
+      whyP2Mid: " and the ",
+      whyP2Mahabharata: "Mahabharata",
+      whyP2After: " in a musical form known as ",
+      whyP2Strong: "Kilippattu",
+      whyP2End:
+        " (the parrot’s song). Five hundred years later, his verses are still chanted in Kerala homes, and children still begin their schooling by tracing letters in his ancestral courtyard at Thunchan Parambu.",
+      ledgerHeading: "Biographical Ledger",
+      dividerInvocation: "The Parrot's Invocation",
+      fromRamayanam: "From Adhyathma Ramayanam Kilippattu",
+      dividerExplore: "Explore the Monograph",
+      cards: {
+        part1: "Part I",
+        card1Title: "Life & Chronological Timeline",
+        card1Desc:
+          "From his early schooling in Trikkandiyur and travels across South India to his final monastery at Chittoor Gurumadom.",
+        card1Cta: "Read Biography →",
+        part2: "Part II",
+        card2Title: "Major Works & Verses",
+        card2Desc:
+          "Plain-English guides to Adhyathma Ramayanam, Srimahabharatam, and Harinama Keerthanam with Malayalam text.",
+        card2Cta: "View Works →",
+        part3: "Part III",
+        card3Title: "Script, Bhakti & Glossary",
+        card3Desc:
+          "How Arya-ezhuthu shaped the modern Malayalam alphabet, plus a clear glossary of literary and philosophical terms.",
+        card3Cta: "Explore Legacy →",
+      },
+    },
+    map: {
+      eyebrow: "Geographic Context · c. 16th Century",
+      subtitle: "Central Kerala & the Nila Corridor",
+      sea: "ARABIAN SEA",
+      ghats: "WESTERN GHATS",
+      gap: "PALAKKAD GAP",
+      gapSub: "(Route to Tamil & Telugu lands)",
+      river: "Bharathappuzha (Nila) & Sokanasini River",
+      tirurTitle: "Trikkandiyur (Tirur)",
+      tirurSub: "Thunchan Parambu · Birthplace",
+      chittoorTitle: "Chittoor Gurumadom",
+      chittoorSub: "Palakkad · Final Ashram & Samadhi",
+      caption:
+        "Ezhuthachan’s life spanned the cultural corridor of central Kerala—from coastal Vettathunad (Tirur), where he was born, through the Palakkad Gap into Tamil and Telugu centres of Sanskrit learning, and finally to Chittoor on the Sokanasini river.",
+    },
+    biography: {
+      eyebrow: "Part I · Life & Historical Context",
+      title: "Biography of Ezhuthachan",
+      intro:
+        "A five-chapter narrative tracing how a village teacher’s son from Tirur reshaped the language, script, and spiritual literature of Kerala.",
+      chaptersHeading: "Chapters",
+      chapterPrefix: "Chapter",
+      timelineLink: "Chronological Timeline",
+      chronologyDivider: "Chronology",
+      timelineEyebrow: "Sixteenth-Century Kerala",
+      timelineTitle: "Chronological Timeline",
+      timelineIntro:
+        "Key milestones in Ezhuthachan’s life and literary career, alongside historical context noted by Malayalam literary scholars.",
+      historicalNoteLabel: "Historical note:",
+      backOverview: "← Back to Overview",
+      nextWorks: "Continue to Major Works →",
+    },
+    works: {
+      eyebrow: "Part II · Literary Canon",
+      title: "Major Works & Excerpts",
+      intro:
+        "An accessible guide to Ezhuthachan’s epics, philosophical hymns, and works attributed to his school—paired with original Malayalam script, phonetic transliteration, and commentary.",
+      significanceHeading: "Historical & Literary Significance",
+      sourceHeading: "Source Tradition",
+      themesHeading: "Key Themes",
+      excerptHeading: "Selected Verse & Translation",
+      prevBio: "← Biography & Timeline",
+      nextLegacy: "Continue to Legacy & Script →",
+    },
+    legacy: {
+      eyebrow: "Part III · Language, Script & Culture",
+      title: "Legacy & the Malayalam Script",
+      intro:
+        "Why Ezhuthachan’s influence extends far beyond poetry—into the very alphabet Malayalam speakers write today and the cultural rituals of literacy in Kerala.",
+      pillarPrefix: "Pillar",
+      impactHeading: "Lasting Impact",
+      scriptDivider: "Script Evolution",
+      scriptTitle: "From Vatteluttu to Modern Malayalam",
+      scriptIntro:
+        "A clear comparison showing why Ezhuthachan’s adoption of the Grantha-based Arya-ezhuthu script was a turning point in South Indian literary history.",
+      tableHeaders: ["Aspect", "Earlier Scripts (Vatteluttu / Kolezhuthu)", "Arya-ezhuthu (Popularized by Ezhuthachan)"],
+      tableRows: [
+        [
+          "Phonetic Range",
+          "Lacked distinct letters for aspirated consonants (kh, gh, th, dh, bh) and sibilants.",
+          "Full 51-letter system representing both native Dravidian and Sanskrit sounds.",
+        ],
+        [
+          "Regional Reach",
+          "Varied by region and community; difficult to read across principalities.",
+          "Unified written Malayalam from northern Malabar to southern Travancore.",
+        ],
+        [
+          "Literary Result",
+          "Split between simple folk songs and elite Sanskritized Manipravalam.",
+          "Enabled a single, rich standard Malayalam capable of epic poetry and philosophy.",
+        ],
+      ],
+      glossaryDivider: "Glossary",
+      glossaryTitle: "Glossary of Terms",
+      glossaryIntro:
+        "Essential Malayalam literary, script, and philosophical terms encountered when reading about Ezhuthachan.",
+      prevWorks: "← Major Works",
+      nextSources: "Sources & Further Reading →",
+    },
+    sources: {
+      eyebrow: "Part IV · Bibliography & Methodology",
+      title: "Sources & Further Reading",
+      intro:
+        "Key literary histories, English-language surveys, and institutional archives that inform our modern understanding of Ezhuthachan’s life and works.",
+      methodHeading: "A Note on Historical Method",
+      methodBody:
+        "No contemporary diary, royal grant, or dated colophon records the exact year of Ezhuthachan’s birth or death. Modern scholarship reconstructs his life by cross-referencing internal linguistic clues in his poems, references by seventeenth- and eighteenth-century Kerala writers, and living institutional traditions at Thunchan Parambu (Tirur) and Chittoor Gurumadom (Palakkad). Throughout this site, established textual facts are distinguished from oral tradition (aithihyam).",
+      bibDivider: "Bibliography",
+      bibTitle: "Recommended Reference Works",
+      prevLegacy: "← Legacy & Script",
+      returnOverview: "Return to Overview",
+    },
+  },
+  ml: {
+    siteTitle: "തുഞ്ചത്ത് എഴുത്തച്ഛൻ",
+    siteSubtitle: "16-ാം നൂറ്റാണ്ട് · സാഹിത്യ പഠനം",
+    nav: {
+      overview: "ആമുഖം",
+      biography: "ജീവചരിത്രം",
+      works: "പ്രധാന കൃതികൾ",
+      legacy: "പൈതൃകവും ലിപിയും",
+      sources: "അവലംബം",
+      menu: "മെനു",
+      close: "അടയ്ക്കുക",
+      switchToDark: "ഡാർക്ക് മോഡിലേക്ക് മാറുക",
+      switchToLight: "ലൈറ്റ് മോഡിലേക്ക് മാറുക",
+    },
+    footer: {
+      fullName: "തുഞ്ചത്ത് രാമാനുജൻ എഴുത്തച്ഛൻ",
+      mlName: "Thunchathu Ramanujan Ezhuthachan",
+      about:
+        "ആധുനിക മലയാള സാഹിത്യത്തിന്റെ പിതാവും പതിനാറാം നൂറ്റാണ്ടിലെ മഹാകവിയും ദാർശനികനുമായ തുഞ്ചത്ത് എഴുത്തച്ഛനെക്കുറിച്ചുള്ള സമഗ്രമായ ഇംഗ്ലീഷ്-മലയാളം പഠനശേഖരം.",
+      sectionsHeading: "വിഭാഗങ്ങൾ",
+      sectionLinks: {
+        overview: "ആമുഖം",
+        biography: "ജീവചരിത്രവും കാലഗണനയും",
+        works: "പ്രധാന കൃതികളും വരികളും",
+        legacy: "പൈതൃകവും മലയാള ലിപിയും",
+        sources: "അവലംബവും കൂടുതൽ വായനയും",
+      },
+      landmarksHeading: "ചരിത്ര കേന്ദ്രങ്ങൾ",
+      thunchanName: "തുഞ്ചൻ പറമ്പ്",
+      thunchanDesc: "തൃക്കണ്ടിയൂർ, തിരൂർ, മലപ്പുറം — ജന്മസ്ഥലവും വിദ്യാരംഭ കേന്ദ്രവും",
+      chittoorName: "ചിറ്റൂർ ഗുരുമഠം",
+      chittoorDesc: "ചിറ്റൂർ, പാലക്കാട് — അന്ത്യകാല ആശ്രമവും സമാധി സ്ഥലവും",
+      colophonLeft: "വിദ്യാർത്ഥികൾക്കും സാധാരണ വായനക്കാർക്കുമായി തയ്യാറാക്കിയ സ്വതന്ത്ര പഠനരേഖ.",
+      colophonRight: "മലയാളം വരികളും ഇംഗ്ലീഷ് വിവർത്തനവും സഹിതം.",
+    },
+    home: {
+      eyebrow: "16-ാം നൂറ്റാണ്ടിലെ കേരളം · ജീവചരിത്രം",
+      h1: "തുഞ്ചത്ത് രാമാനുജൻ എഴുത്തച്ഛൻ",
+      secondaryName: "Thunchathu Ramanujan Ezhuthachan",
+      leadPrefix: "",
+      leadEmphasis: "ആധുനിക മലയാള സാഹിത്യത്തിന്റെ പിതാവ്",
+      leadSuffix:
+        " എന്ന് ആദരിക്കപ്പെടുന്ന പതിനാറാം നൂറ്റാണ്ടിലെ മഹാകവിയും ആചാര്യനും. മലയാള ലിപി ഏകീകരിക്കുകയും സംസ്കൃത തത്ത്വചിന്തയെ സാധാരണക്കാരുടെ ഭാഷയുമായി ഇണക്കിച്ചേർക്കുകയും ഇതിഹാസങ്ങളെ ഓരോ മലയാളിയുടെയും വീട്ടുമുറ്റത്ത് എത്തിക്കുകയും ചെയ്ത യുഗപുരുഷൻ.",
+      ctaBio: "പൂർണ്ണ ജീവചരിത്രം വായിക്കുക",
+      ctaWorks: "പ്രധാന കൃതികൾ കാണുക",
+      portraitAlt: "തുഞ്ചത്ത് രാമാനുജൻ എഴുത്തച്ഛന്റെ പരമ്പരാഗത ഛായാചിത്രം",
+      portraitCaption: "തുഞ്ചത്ത് രാമാനുജൻ എഴുത്തച്ഛൻ — പരമ്പരാഗത ഛായാചിത്രം",
+      dividerGlance: "ഒറ്റനോട്ടത്തിൽ",
+      whyHeading: "എഴുത്തച്ഛന്റെ പ്രസക്തി",
+      whyP1:
+        "എഴുത്തച്ഛന് മുമ്പ് കേരളത്തിലെ സാഹിത്യം വരേണ്യവർഗ്ഗത്തിന് മാത്രം മനസ്സിലാകുന്ന സംസ്കൃതപ്രചുരമായ മണിപ്രവാള കാവ്യങ്ങളായും പ്രാദേശിക നാടൻപാട്ടുകളായും വിഭജിക്കപ്പെട്ടിരുന്നു. ഗ്രാമീണ എഴുത്തുപള്ളികളിൽ നിന്നും താളിയോല ഗ്രന്ഥങ്ങളിൽ നിന്നും പ്രവർത്തിച്ചുകൊണ്ട് അദ്ദേഹം മലയാളത്തെ ഏകീകൃതവും ഭാവസമ്പന്നവുമായ ഒരു സാഹിത്യഭാഷയായി വളർത്തി.",
+      whyP2Before: "വിജ്ഞാനത്തെ ജാതിയുടെയും ഭാഷയുടെയും മതിലുകൾക്കുള്ളിൽ തളച്ചിടുന്നതിന് പകരം, അദ്ദേഹം ",
+      whyP2Ramayana: "രാമായണവും",
+      whyP2Mid: " ",
+      whyP2Mahabharata: "മഹാഭാരതവും",
+      whyP2After: " ലളിതവും സംഗീതാത്മകവുമായ ",
+      whyP2Strong: "കിളിപ്പാട്ട്",
+      whyP2End:
+        " രീതിയിൽ പുനരാവിഷ്കരിച്ചു. അഞ്ഞൂറ് വർഷങ്ങൾക്ക് ശേഷവും കേരളത്തിലെ വീടുകളിൽ അദ്ദേഹത്തിന്റെ വരികൾ ഉരുവിടുന്നു; തിരൂരിലെ തുഞ്ചൻ പറമ്പിൽ കുഞ്ഞുങ്ങൾ ആദ്യാക്ഷരം കുറിക്കുന്നു.",
+      ledgerHeading: "ജീവചരിത്ര സംഗ്രഹം",
+      dividerInvocation: "കിളിപ്പാട്ടിന്റെ തുടക്കം",
+      fromRamayanam: "അദ്ധ്യാത്മരാമായണം കിളിപ്പാട്ടിൽ നിന്ന്",
+      dividerExplore: "കൂടുതൽ വായിക്കുക",
+      cards: {
+        part1: "ഭാഗം I",
+        card1Title: "ജീവിതവും കാലഗണനയും",
+        card1Desc:
+          "തിരൂർ തൃക്കണ്ടിയൂരിലെ ബാല്യവും ദക്ഷിണേന്ത്യൻ യാത്രകളും മുതൽ ചിറ്റൂർ ഗുരുമഠത്തിലെ അന്ത്യകാലം വരെ.",
+        card1Cta: "ജീവചരിത്രം വായിക്കുക →",
+        part2: "ഭാഗം II",
+        card2Title: "പ്രധാന കൃതികളും വരികളും",
+        card2Desc:
+          "അദ്ധ്യാത്മരാമായണം, ശ്രീമഹാഭാരതം, ഹരിനാമകീർത്തനം എന്നിവയുടെ ലളിതമായ പരിചയപ്പെടുത്തൽ.",
+        card2Cta: "കൃതികൾ കാണുക →",
+        part3: "ഭാഗം III",
+        card3Title: "ലിപി, ഭക്തിപ്രസ്ഥാനം & നിഘണ്ടു",
+        card3Desc:
+          "ആര്യെഴുത്ത് ആധുനിക മലയാള ലിപിയെ എങ്ങനെ രൂപപ്പെടുത്തി എന്നതും സാഹിത്യപദങ്ങളുടെ അർത്ഥവും.",
+        card3Cta: "പൈതൃകം അറിയുക →",
+      },
+    },
+    map: {
+      eyebrow: "ഭൂമിശാസ്ത്ര പശ്ചാത്തലം · 16-ാം നൂറ്റാണ്ട്",
+      subtitle: "മധ്യകേരളവും നിളാ തീരവും",
+      sea: "അറബിക്കടൽ",
+      ghats: "പശ്ചിമഘട്ടം",
+      gap: "പാലക്കാട് ചുരം",
+      gapSub: "(തമിഴ്-തെലുങ്ക് നാടുകളിലേക്കുള്ള പാത)",
+      river: "ഭാരതപ്പുഴ (നിള) & ശോകനാശിനി പുഴ",
+      tirurTitle: "തൃക്കണ്ടിയൂർ (തിരൂർ)",
+      tirurSub: "തുഞ്ചൻ പറമ്പ് · ജന്മസ്ഥലം",
+      chittoorTitle: "ചിറ്റൂർ ഗുരുമഠം",
+      chittoorSub: "പാലക്കാട് · അന്ത്യകാല ആശ്രമം",
+      caption:
+        "തീരദേശത്തെ വെട്ടത്തുനാട്ടിൽ (തിരൂർ) ജനിച്ച എഴുത്തച്ഛന്റെ ജീവിതം പാലക്കാട് ചുരം വഴി തമിഴ്-തെലുങ്ക് സംസ്കൃത പഠനകേന്ദ്രങ്ങളിലേക്കും ഒടുവിൽ ശോകനാശിനി പുഴയുടെ തീരത്തെ ചിറ്റൂരിലേക്കും വ്യാപിച്ചു.",
+    },
+    biography: {
+      eyebrow: "ഭാഗം I · ജീവിതവും ചരിത്രപശ്ചാത്തലവും",
+      title: "എഴുത്തച്ഛന്റെ ജീവചരിത്രം",
+      intro:
+        "തിരൂരിലെ ഒരു ഗ്രാമീണ എഴുത്തച്ഛന്റെ മകൻ കേരളത്തിന്റെ ഭാഷയെയും ലിപിയെയും ആത്മീയ സാഹിത്യത്തെയും എങ്ങനെ മാറ്റിമറിച്ചു എന്ന് വിവരിക്കുന്ന അഞ്ച് അധ്യായങ്ങൾ.",
+      chaptersHeading: "അധ്യായങ്ങൾ",
+      chapterPrefix: "അധ്യായം",
+      timelineLink: "കാലഗണന (Timeline)",
+      chronologyDivider: "കാലഗണന",
+      timelineEyebrow: "പതിനാറാം നൂറ്റാണ്ടിലെ കേരളം",
+      timelineTitle: "പ്രധാന നാഴികക്കല്ലുകൾ",
+      timelineIntro:
+        "എഴുത്തച്ഛന്റെ ജീവിതത്തിലെയും സാഹിത്യസപര്യയിലെയും പ്രധാന ഘട്ടങ്ങളും ചരിത്രപരമായ കുറിപ്പുകളും.",
+      historicalNoteLabel: "ചരിത്രക്കുറിപ്പ്:",
+      backOverview: "← ആമുഖത്തിലേക്ക്",
+      nextWorks: "പ്രധാന കൃതികളിലേക്ക് →",
+    },
+    works: {
+      eyebrow: "ഭാഗം II · സാഹിത്യ കൃതികൾ",
+      title: "പ്രധാന കൃതികളും വരികളും",
+      intro:
+        "എഴുത്തച്ഛന്റെ ഇതിഹാസ കാവ്യങ്ങളും ഭക്തി-തത്ത്വചിന്താ കൃതികളും സാധാരണക്കാർക്ക് എളുപ്പത്തിൽ മനസ്സിലാക്കാവുന്ന വിവരണത്തോടെ.",
+      significanceHeading: "ചരിത്രപരവും സാഹിത്യപരവുമായ പ്രാധാന്യം",
+      sourceHeading: "അവലംബ പാരമ്പര്യം",
+      themesHeading: "പ്രധാന ആശയങ്ങൾ",
+      excerptHeading: "തിരഞ്ഞെടുത്ത വരികളും ആശയവും",
+      prevBio: "← ജീവചരിത്രവും കാലഗണനയും",
+      nextLegacy: "പൈതൃകവും ലിപിയും →",
+    },
+    legacy: {
+      eyebrow: "ഭാഗം III · ഭാഷ, ലിപി, സംസ്കാരം",
+      title: "പൈതൃകവും മലയാള ലിപിയും",
+      intro:
+        "കവിതയ്ക്കപ്പുറം ഇന്ന് നാം എഴുതുന്ന മലയാള അക്ഷരമാലയെയും കേരളത്തിലെ വിദ്യാരംഭ സംസ്കാരത്തെയും എഴുത്തച്ഛൻ എങ്ങനെ സ്വാധീനിച്ചു.",
+      pillarPrefix: "തൂണ്",
+      impactHeading: "ദീർഘകാല സ്വാധീനം",
+      scriptDivider: "ലിപിയുടെ പരിണാമം",
+      scriptTitle: "വട്ടെഴുത്തിൽ നിന്ന് ആധുനിക മലയാളത്തിലേക്ക്",
+      scriptIntro:
+        "ഗ്രന്ഥലിപിയിൽ നിന്ന് വികസിച്ച ആര്യെഴുത്തിനെ എഴുത്തച്ഛൻ ജനകീയമാക്കിയത് ദക്ഷിണേന്ത്യൻ ഭാഷാ ചരിത്രത്തിൽ എങ്ങനെ വഴിത്തിരിവായി.",
+      tableHeaders: ["ഘടകം", "പഴയ ലിപികൾ (വട്ടെഴുത്ത് / കോലെഴുത്ത്)", "ആര്യെഴുത്ത് (എഴുത്തച്ഛൻ ജനകീയമാക്കിയത്)"],
+      tableRows: [
+        [
+          "അക്ഷരവ്യാപ്തി",
+          "മഹാപ്രാണങ്ങൾ (ഖ, ഘ, ഥ, ധ, ഭ), ഊഷ്മാക്കൾ എന്നിവയ്ക്ക് പ്രത്യേക അക്ഷരങ്ങൾ കുറവായിരുന്നു.",
+          "ദ്രാവിഡ ശബ്ദങ്ങളും സംസ്കൃത ശബ്ദങ്ങളും കൃത്യമായി എഴുതാൻ കഴിയുന്ന 51 അക്ഷരമാല.",
+        ],
+        [
+          "പ്രാദേശിക വ്യാപ്തി",
+          "ഓരോ നാട്ടുരാജ്യത്തും സമുദായത്തിലും വ്യത്യസ്ത രൂപങ്ങൾ; പരസ്പരം വായിക്കാൻ പ്രയാസം.",
+          "വടക്കൻ മലബാർ മുതൽ തെക്കൻ തിരുവിതാംകൂർ വരെ ഏകീകൃത മലയാള ലിപി.",
+        ],
+        [
+          "സാഹിത്യ ഫലം",
+          "ലളിതമായ നാടൻപാട്ടുകളായും വരേണ്യ മണിപ്രവാളമായും സാഹിത്യം വിഭജിക്കപ്പെട്ടിരുന്നു.",
+          "ഇതിഹാസങ്ങളും തത്ത്വചിന്തയും സാധാരണക്കാർക്ക് വായിക്കാവുന്ന ഏകീകൃത മലയാളം പിറന്നു.",
+        ],
+      ],
+      glossaryDivider: "പദകോശം",
+      glossaryTitle: "പ്രധാന പദങ്ങളുടെ അർത്ഥം",
+      glossaryIntro:
+        "എഴുത്തച്ഛനെയും കൃതികളെയും കുറിച്ച് വായിക്കുമ്പോൾ പരിചയപ്പെടേണ്ട പ്രധാന സാഹിത്യ-ദാർശനിക പദങ്ങൾ.",
+      prevWorks: "← പ്രധാന കൃതികൾ",
+      nextSources: "അവലംബവും കൂടുതൽ വായനയും →",
+    },
+    sources: {
+      eyebrow: "ഭാഗം IV · ഗ്രന്ഥസൂചിയും പഠനരീതിയും",
+      title: "അവലംബവും കൂടുതൽ വായനയും",
+      intro:
+        "എഴുത്തച്ഛന്റെ ജീവിതത്തെയും കൃതികളെയും കുറിച്ച് ആധുനിക ചരിത്രകാരന്മാർ ആശ്രയിക്കുന്ന പ്രധാന സാഹിത്യചരിത്ര ഗ്രന്ഥങ്ങളും പഠനങ്ങളും.",
+      methodHeading: "ചരിത്രപരമായ സമീപനത്തെക്കുറിച്ച്",
+      methodBody:
+        "എഴുത്തച്ഛന്റെ ജനന-മരണ വർഷങ്ങൾ രേഖപ്പെടുത്തുന്ന സമകാലിക രേഖകളൊന്നും ലഭ്യമല്ല. കൃതികളിലെ ഭാഷാശൈലി, പതിനേഴാം-പതിനെട്ടാം നൂറ്റാണ്ടുകളിലെ എഴുത്തുകാരുടെ പരാമർശങ്ങൾ, തിരൂർ തുഞ്ചൻ പറമ്പിലെയും പാലക്കാട് ചിറ്റൂർ ഗുരുമഠത്തിലെയും പാരമ്പര്യങ്ങൾ എന്നിവ താരതമ്യം ചെയ്താണ് ചരിത്രകാരന്മാർ അദ്ദേഹത്തിന്റെ കാലഘട്ടം നിർണ്ണയിക്കുന്നത്.",
+      bibDivider: "ഗ്രന്ഥസൂചി",
+      bibTitle: "പ്രധാന റഫറൻസ് കൃതികൾ",
+      prevLegacy: "← പൈതൃകവും ലിപിയും",
+      returnOverview: "ആമുഖത്തിലേക്ക് മടങ്ങുക",
+    },
+  },
+} as const;
+
+export function getUiText(lang: Language) {
+  return UI_TEXT[lang];
+}

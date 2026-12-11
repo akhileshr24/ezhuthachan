@@ -1,0 +1,108 @@
+@import "tailwindcss";
+
+:root {
+  --color-paper: #FAF7F2;
+  --color-linen: #F3EFE6;
+  --color-ink: #1C1917;
+  --color-ink-muted: #57534E;
+  --color-ink-subtle: #78716C;
+  --color-rule: #E2DDD3;
+  --color-rule-strong: #C9C1B2;
+  --color-vermilion: #8C2D19;
+  --color-ochre: #9A6B2F;
+  --selection-bg: rgba(140, 45, 25, 0.14);
+}
+
+html.dark {
+  --color-paper: #161412;
+  --color-linen: #201D1A;
+  --color-ink: #EAE4D9;
+  --color-ink-muted: #B8B0A4;
+  --color-ink-subtle: #8C857B;
+  --color-rule: #2E2924;
+  --color-rule-strong: #453E36;
+  --color-vermilion: #D96B52;
+  --color-ochre: #C99A5B;
+  --selection-bg: rgba(217, 107, 82, 0.24);
+}
+
+@theme inline {
+  --color-paper: var(--color-paper);
+  --color-linen: var(--color-linen);
+  --color-ink: var(--color-ink);
+  --color-ink-muted: var(--color-ink-muted);
+  --color-ink-subtle: var(--color-ink-subtle);
+  --color-rule: var(--color-rule);
+  --color-rule-strong: var(--color-rule-strong);
+  --color-vermilion: var(--color-vermilion);
+  --color-ochre: var(--color-ochre);
+
+  --font-display: var(--font-cormorant), Georgia, serif;
+  --font-serif: var(--font-newsreader), Georgia, serif;
+  --font-sans: var(--font-inter), system-ui, -apple-system, sans-serif;
+  --font-malayalam: var(--font-noto-malayalam), "Noto Serif Malayalam", serif;
+}
+
+@layer base {
+  html {
+    background-color: var(--color-paper);
+    color: var(--color-ink);
+    font-family: var(--font-serif);
+    scroll-behavior: smooth;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    transition: background-color 0.2s ease, color 0.2s ease;
+  }
+
+  html[lang="ml"] body {
+    font-family: var(--font-malayalam), var(--font-serif);
+    line-height: 1.85;
+  }
+
+  body {
+    background-color: var(--color-paper);
+    color: var(--color-ink);
+    line-height: 1.75;
+    font-size: 1.125rem;
+  }
+
+  ::selection {
+    background-color: var(--selection-bg);
+    color: var(--color-ink);
+  }
+}
+
+/* Editorial Drop Cap */
+.drop-cap::first-letter {
+  font-family: var(--font-display);
+  float: left;
+  font-size: 4.25rem;
+  line-height: 0.82;
+  padding-top: 0.25rem;
+  padding-right: 0.65rem;
+  font-weight: 600;
+  color: var(--color-vermilion);
+}
+
+html[lang="ml"] .drop-cap::first-letter {
+  font-family: var(--font-malayalam);
+  font-size: 3.1rem;
+  line-height: 0.95;
+  padding-top: 0.2rem;
+}
+
+/* Subtle horizontal divider */
+.editorial-rule {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  color: var(--color-rule-strong);
+}
+
+.editorial-rule::before,
+.editorial-rule::after {
+  content: "";
+  flex: 1;
+  height: 1px;
+  background-color: var(--color-rule);
+}
